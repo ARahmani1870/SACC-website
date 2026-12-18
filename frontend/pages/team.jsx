@@ -30,10 +30,21 @@ export default function Home() {
     {
       name: "Shradha Kedia",
       imgSrc: "/assets/images/shraddah.jpg",
-      InstaID: "./team",
       linkedinLink: "https://www.linkedin.com/in/shradha-kedia-b67906375/",
-      githubLink: "./team",
       position: "Team Head",
+    },
+    {
+      name: "Sarthak Sarangi",
+      imgSrc: "/assets/images/Sarthak.jpg",
+      linkedinLink: "https://www.linkedin.com/in/sarthak-sarangi-34738a420",
+      githubLink: "https://github.com/sarthaks-hash",
+      position: "Member",
+    },
+    {
+      name: "Soham Gupta",
+      imgSrc: "/assets/images/SohamGupta.jpg",
+      InstaID: "https://www.instagram.com/sohamgp",
+      position: "Member",
     },
   ];
 
@@ -41,30 +52,45 @@ export default function Home() {
     {
       name: "Sahejreet Singh Sethi",
       imgSrc: "/assets/images/sahejreet.jpeg",
-      InstaID: "https://www.instagram.com/sahej.sethii?igsh=b3g5eTVqY2NvZjlu",
-      linkedinLink: "https://www.linkedin.com/in/sahejreet-singh-5a6821377?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+      InstaID: "https://www.instagram.com/sahej.sethii",
+      linkedinLink: "https://www.linkedin.com/in/sahejreet-singh-5a6821377",
       githubLink: "https://github.com/Sahej-sethi",
       position: "Team Head",
-    }
+    },
+    {
+      name: "Vasundhara Devanur",
+      imgSrc: "/assets/images/VasundharaDevanur.jpg",
+      InstaID: "https://www.instagram.com/vasundharad_2009",
+      linkedinLink: "https://www.linkedin.com/in/vasundhara-devanur-a07a253b3",
+      position: "Member",
+    },
   ]
   
   const OUTREACH = [
     {
       name: "Satyarth Gupta",
       imgSrc: "/assets/images/SACC_logo.png",
-      InstaID: "www.instagram.com/satypatty",
-      linkedinLink: "www.linkedin.com/in/satyarthgupta07",
+      InstaID: "https://www.instagram.com/satypatty",
+      linkedinLink: "https://www.linkedin.com/in/satyarthgupta07",
       githubLink: "https://www.github.com/SatyarthGupta",
       position: "Team Head",
     },
     {
       name: "Chandralekhya Gopavarapu",
       imgSrc: "/assets/images/SACC_logo.png",
-      InstaID: "https://www.instagram.com/gopavarapuramadevi?igsh=aWdlcXp4MGpoMHU0",
-      linkedinLink: "https://www.linkedin.com/in/chandralekhya-gopavarapu-18400a372?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+      InstaID: "https://www.instagram.com/gopavarapuramadevi",
+      linkedinLink: "https://www.linkedin.com/in/chandralekhya-gopavarapu-18400a372",
       githubLink: "https://github.com/chan-dralekhya",
       position: "Member",
     },  
+    {
+      name: "Harith Yerragolam",
+      imgSrc: "/assets/images/HarithY.png",
+      InstaID: "https://www.instagram.com/disturbed_harshness/",
+      linkedinLink: "https://www.linkedin.com/in/harith-yerragolam/",
+      githubLink: "https://github.com/Harith-Y/",
+      position: "Member",
+    },
   ];
 
   const TECH = [
@@ -79,9 +105,15 @@ export default function Home() {
     {
       name: "Abdullah Rahmani",
       imgSrc: "/assets/images/rahmani.jpg",
-      InstaID: "https://www.instagram.com/abd.r_1870",
       linkedinLink: "https://www.linkedin.com/in/abdullah-rahmani-75b3a0373",
       githubLink: "https://github.com/ARahmani1870",
+      position: "Member",
+    },
+    {
+      name: "Rushil Sharma",
+      imgSrc: "/assets/images/rushilSharma.jpeg",
+      linkedinLink: "https://www.linkedin.com/in/rushil-sharma-b3107a361/",
+      githubLink: "https://github.com/Rushil-Sharma",
       position: "Member",
     },
   ];
